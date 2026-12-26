@@ -12,7 +12,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.12
-      - run: unzip -o TeddyVisuals.zip -d mod
+      - run: unzip -o TeddyFinal.zip -d mod
       - run: gradle build
         working-directory: mod
       - uses: actions/upload-artifact@v4
